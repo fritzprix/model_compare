@@ -1,0 +1,11 @@
+# Model Comparison Results
+
+이 디렉토리에는 모델 비교 실험 결과가 저장됩니다.
+
+## 생성되는 파일
+
+- `model_comparison_report.md`: 전체 분석 리포트
+- `layerwise_*.png`: 레이어별 유사도 그래프
+- `heatmap_*.png`: 파라미터 유사도 히트맵
+
+실험을 실행하면 자동으로 생성됩니다.
